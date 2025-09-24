@@ -15,3 +15,4 @@ Autres ressources utiles :
 * [Incredible LLM visualizer](https://bbycroft.net/llm)
 * [Inside an ANN](https://x.com/gabeElbling/status/1850220333631943068)
 * [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY)
+* [Visualisation LLM](https://github.com/DarkStarStrix/Nexa_Visualize)

@@ -16,3 +16,5 @@ Autres ressources utiles :
 * [Inside an ANN](https://x.com/gabeElbling/status/1850220333631943068)
 * [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 * [Visualisation LLM](https://github.com/DarkStarStrix/Nexa_Visualize)
+* [L'intérieur d'un ordinateur](https://somethingbig.ai/computer)
+* [Les transformers expliqué](https://poloclub.github.io/transformer-explainer/)
